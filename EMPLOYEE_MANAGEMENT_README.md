@@ -10,11 +10,6 @@ A small command-line program in Python for managing employee records with a dict
 - Remove an employee by ID
 - Use a numbered menu to select an action
 
-## Screenshot
-
-Example of adding an employee from the command-line menu:
-
-![Employee Management System showing an employee being added](employee-management-screenshot.png)
 
 ## Requirements
 
